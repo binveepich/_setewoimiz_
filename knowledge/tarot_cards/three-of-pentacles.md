@@ -1,3 +1,3 @@
 # Three of Pentacles
 
-Build something together by recognizing and drawing on what each person can contribute.
+Recognizing how someone's strengths meet a need can open the door to working together.
