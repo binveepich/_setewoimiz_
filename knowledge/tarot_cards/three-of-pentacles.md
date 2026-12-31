@@ -1,3 +1,3 @@
 # Three of Pentacles
 
-Combine different skills to do good work together.
+Recognizing how someone's strengths meet a need can open the door to working together.
