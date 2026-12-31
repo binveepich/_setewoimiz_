@@ -1,0 +1,96 @@
+# Tarot card index
+
+These short readings reflect the project’s interpretation of the Rider–Waite–Smith tradition. Use them as starting points for reflection. Reversals have no separate entries yet.
+
+## Major Arcana
+
+- [The Fool](the-fool.md)
+- [The Magician](the-magician.md)
+- [The High Priestess](the-high-priestess.md)
+- [The Empress](the-empress.md)
+- [The Emperor](the-emperor.md)
+- [The Hierophant](the-hierophant.md)
+- [The Lovers](the-lovers.md)
+- [The Chariot](the-chariot.md)
+- [Strength](strength.md)
+- [The Hermit](the-hermit.md)
+- [Wheel of Fortune](wheel-of-fortune.md)
+- [Justice](justice.md)
+- [The Hanged Man](the-hanged-man.md)
+- [Death](death.md)
+- [Temperance](temperance.md)
+- [The Devil](the-devil.md)
+- [The Tower](the-tower.md)
+- [The Star](the-star.md)
+- [The Moon](the-moon.md)
+- [The Sun](the-sun.md)
+- [Judgement](judgement.md)
+- [The World](the-world.md)
+
+## Wands
+
+- [Ace of Wands](ace-of-wands.md)
+- [Two of Wands](two-of-wands.md)
+- [Three of Wands](three-of-wands.md)
+- [Four of Wands](four-of-wands.md)
+- [Five of Wands](five-of-wands.md)
+- [Six of Wands](six-of-wands.md)
+- [Seven of Wands](seven-of-wands.md)
+- [Eight of Wands](eight-of-wands.md)
+- [Nine of Wands](nine-of-wands.md)
+- [Ten of Wands](ten-of-wands.md)
+- [Page of Wands](page-of-wands.md)
+- [Knight of Wands](knight-of-wands.md)
+- [Queen of Wands](queen-of-wands.md)
+- [King of Wands](king-of-wands.md)
+
+## Cups
+
+- [Ace of Cups](ace-of-cups.md)
+- [Two of Cups](two-of-cups.md)
+- [Three of Cups](three-of-cups.md)
+- [Four of Cups](four-of-cups.md)
+- [Five of Cups](five-of-cups.md)
+- [Six of Cups](six-of-cups.md)
+- [Seven of Cups](seven-of-cups.md)
+- [Eight of Cups](eight-of-cups.md)
+- [Nine of Cups](nine-of-cups.md)
+- [Ten of Cups](ten-of-cups.md)
+- [Page of Cups](page-of-cups.md)
+- [Knight of Cups](knight-of-cups.md)
+- [Queen of Cups](queen-of-cups.md)
+- [King of Cups](king-of-cups.md)
+
+## Swords
+
+- [Ace of Swords](ace-of-swords.md)
+- [Two of Swords](two-of-swords.md)
+- [Three of Swords](three-of-swords.md)
+- [Four of Swords](four-of-swords.md)
+- [Five of Swords](five-of-swords.md)
+- [Six of Swords](six-of-swords.md)
+- [Seven of Swords](seven-of-swords.md)
+- [Eight of Swords](eight-of-swords.md)
+- [Nine of Swords](nine-of-swords.md)
+- [Ten of Swords](ten-of-swords.md)
+- [Page of Swords](page-of-swords.md)
+- [Knight of Swords](knight-of-swords.md)
+- [Queen of Swords](queen-of-swords.md)
+- [King of Swords](king-of-swords.md)
+
+## Pentacles
+
+- [Ace of Pentacles](ace-of-pentacles.md)
+- [Two of Pentacles](two-of-pentacles.md)
+- [Three of Pentacles](three-of-pentacles.md)
+- [Four of Pentacles](four-of-pentacles.md)
+- [Five of Pentacles](five-of-pentacles.md)
+- [Six of Pentacles](six-of-pentacles.md)
+- [Seven of Pentacles](seven-of-pentacles.md)
+- [Eight of Pentacles](eight-of-pentacles.md)
+- [Nine of Pentacles](nine-of-pentacles.md)
+- [Ten of Pentacles](ten-of-pentacles.md)
+- [Page of Pentacles](page-of-pentacles.md)
+- [Knight of Pentacles](knight-of-pentacles.md)
+- [Queen of Pentacles](queen-of-pentacles.md)
+- [King of Pentacles](king-of-pentacles.md)
