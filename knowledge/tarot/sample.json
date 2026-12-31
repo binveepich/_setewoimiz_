@@ -1,0 +1,57 @@
+{
+  "language": "en",
+  "deck_reference": "Rider–Waite–Smith",
+  "orientation": "upright",
+  "editorial_status": "example",
+  "cards": [
+    {
+      "id": "the-moon",
+      "name": "The Moon",
+      "symbols": [
+        "Moonlight",
+        "A path between two towers"
+      ],
+      "interpretation": "You may see only part of the path and still have enough light to begin.",
+      "reflection_question": "What do you know, and what are you assuming?"
+    },
+    {
+      "id": "eight-of-swords",
+      "name": "Eight of Swords",
+      "symbols": [
+        "A blindfolded figure",
+        "Swords surrounding the figure"
+      ],
+      "interpretation": "One limit may be a condition you set yourself and could relax.",
+      "reflection_question": "What are you waiting to get right before you let yourself begin?"
+    },
+    {
+      "id": "page-of-pentacles",
+      "name": "Page of Pentacles",
+      "symbols": [
+        "A figure studying a pentacle held up in both hands"
+      ],
+      "interpretation": "A small, tangible experiment can give you something to evaluate.",
+      "reflection_question": "What could you make in fifteen minutes and review right away?"
+    }
+  ],
+  "spreads": [
+    {
+      "id": "notice-release-try",
+      "name": "Notice, release, try",
+      "positions": [
+        {
+          "id": "notice",
+          "question": "What deserves a closer look?"
+        },
+        {
+          "id": "release",
+          "question": "Which condition could you relax?"
+        },
+        {
+          "id": "try",
+          "question": "What small step could you try?"
+        }
+      ]
+    }
+  ]
+}
