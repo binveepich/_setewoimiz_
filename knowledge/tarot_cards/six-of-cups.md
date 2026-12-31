@@ -1,3 +1,3 @@
 # Six of Cups
 
-Kỷ niệm xưa gợi lại cảm giác thân quen và dịu dàng.
+A memory brings back a familiar tenderness.

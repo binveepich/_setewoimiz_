@@ -1,3 +1,3 @@
 # Ace of Pentacles
 
-Một cơ hội cụ thể có thể tạo nền tảng lâu dài.
+A practical opportunity offers a foundation for lasting growth.

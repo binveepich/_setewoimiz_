@@ -1,3 +1,3 @@
 # Death
 
-Một giai đoạn khép lại, mở đường cho sự thay đổi sâu sắc.
+An ending makes room for profound change.

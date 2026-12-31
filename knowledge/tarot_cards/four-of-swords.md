@@ -1,3 +1,3 @@
 # Four of Swords
 
-Tạm ngừng suy tính để đầu óc được nghỉ ngơi.
+Give your mind a chance to rest.

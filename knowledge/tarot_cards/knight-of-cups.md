@@ -1,3 +1,3 @@
 # Knight of Cups
 
-Chủ động bày tỏ tình cảm theo điều trái tim mách bảo.
+Follow your heart and take the first step in expressing affection.

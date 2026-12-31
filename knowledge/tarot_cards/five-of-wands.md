@@ -1,3 +1,3 @@
 # Five of Wands
 
-Nhiều người cùng muốn thể hiện mình nên dễ va chạm.
+Competing voices clash as each tries to be heard.

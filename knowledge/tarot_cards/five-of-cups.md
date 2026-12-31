@@ -1,3 +1,3 @@
 # Five of Cups
 
-Tiếc nuối điều đã mất khiến mình khó thấy những gì còn lại.
+Grief over a loss makes it hard to see what remains.

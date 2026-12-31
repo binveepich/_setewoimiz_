@@ -1,3 +1,3 @@
 # Queen of Pentacles
 
-Thể hiện sự quan tâm bằng việc chăm lo nhu cầu hằng ngày.
+Show care by tending to everyday needs.

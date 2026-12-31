@@ -1,3 +1,3 @@
 # Four of Cups
 
-Mải chìm trong cảm xúc riêng nên khó đón nhận điều được trao.
+Preoccupation with your own feelings can obscure an offer of connection.

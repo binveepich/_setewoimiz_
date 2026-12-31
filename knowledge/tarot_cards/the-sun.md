@@ -1,3 +1,3 @@
 # The Sun
 
-Niềm vui đến khi mọi điều trở nên sáng rõ.
+Clarity brings a sense of joy and openness.

@@ -1,3 +1,3 @@
 # Seven of Cups
 
-Nhiều viễn cảnh hấp dẫn khiến mình khó chọn điều thực tế.
+Many appealing possibilities make a realistic choice difficult.

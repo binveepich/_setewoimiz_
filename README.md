@@ -1,3 +1,5 @@
 # setewoimiz
 
-Bạn có thể bắt đầu bằng cách [tra một trong 78 lá Tarot](knowledge/tarot_cards/README.md). Mỗi lá có một câu gợi ý để bạn tự liên hệ với câu hỏi của mình.
+An English-language guide to Tarot for self-reflection. Explore how the question, the imagery on a card and its position in a spread shape a reading.
+
+[Browse all 78 cards](knowledge/tarot_cards/README.md) by suit or Major Arcana. Each entry offers one short interpretation.

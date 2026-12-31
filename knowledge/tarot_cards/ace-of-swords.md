@@ -1,3 +1,3 @@
 # Ace of Swords
 
-Một nhận thức rõ ràng giúp cắt qua sự rối ren.
+A clear insight cuts through confusion.

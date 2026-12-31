@@ -1,3 +1,3 @@
 # The Moon
 
-Khi mọi thứ còn mờ, nỗi sợ dễ lẫn với trực giác.
+In uncertain light, fear can feel like intuition.

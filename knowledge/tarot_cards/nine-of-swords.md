@@ -1,3 +1,3 @@
 # Nine of Swords
 
-Lo âu cứ lặp lại khiến tâm trí khó nghỉ ngơi.
+Recurring worries make it hard to rest.

@@ -1,3 +1,3 @@
 # Eight of Cups
 
-Rời đi khi điều từng có ý nghĩa không còn đủ đầy.
+Walk away when something once meaningful no longer fulfills you.

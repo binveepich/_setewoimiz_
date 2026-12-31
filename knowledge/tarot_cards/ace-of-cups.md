@@ -1,3 +1,3 @@
 # Ace of Cups
 
-Lòng mở ra để đón nhận một cảm xúc mới.
+Open your heart to a new feeling.

@@ -1,5 +1,8 @@
-## Mục tiêu
+## What changed?
 
-## Nguồn và phần diễn giải của tác giả
+## Sources and interpretation
 
-## Kiểm tra liên kết và quyền chia sẻ
+## Checks
+
+- [ ] Public documentation and examples are in English.
+- [ ] Links work and all material is suitable for publication.

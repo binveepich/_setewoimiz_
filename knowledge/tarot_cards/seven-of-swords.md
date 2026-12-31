@@ -1,3 +1,3 @@
 # Seven of Swords
 
-Giữ kín ý định để tìm đường xoay xở riêng.
+Keep your intentions to yourself while finding a way through.

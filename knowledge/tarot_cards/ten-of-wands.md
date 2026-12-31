@@ -1,3 +1,3 @@
 # Ten of Wands
 
-Ôm quá nhiều trách nhiệm khiến mỗi bước thêm nặng.
+Too many responsibilities make each step feel heavier.

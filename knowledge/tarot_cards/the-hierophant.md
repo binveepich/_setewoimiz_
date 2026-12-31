@@ -1,3 +1,3 @@
 # The Hierophant
 
-Tìm sự chỉ dẫn từ người đi trước hoặc truyền thống chung.
+Seek guidance in a shared tradition or from a mentor.

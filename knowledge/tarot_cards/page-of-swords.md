@@ -1,3 +1,3 @@
 # Page of Swords
 
-Quan sát kỹ và đặt câu hỏi trước khi tin.
+Look closely and ask questions before accepting a claim.
