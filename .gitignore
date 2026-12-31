@@ -1,0 +1,13 @@
+*
+!*/
+!*.md
+!knowledge/tarot/sample.json
+!.gitignore
+.env*
+*.pem
+*.key
+private/
+backup/
+DEV/
+personal_tarot_exp/
+_tmp/
