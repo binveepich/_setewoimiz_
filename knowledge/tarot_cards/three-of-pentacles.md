@@ -1,3 +1,3 @@
 # Three of Pentacles
 
-Combine different skills to do good work together.
+Build something together by recognizing and drawing on what each person can contribute.
