@@ -1,3 +1,3 @@
 # Eight of Pentacles
 
-Rèn tay nghề bằng việc lặp lại và sửa từng chi tiết.
+Build skill through practice and attention to detail.

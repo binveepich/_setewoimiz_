@@ -1,3 +1,3 @@
 # The Empress
 
-Nuôi dưỡng để một điều có cơ hội lớn lên.
+Give something new the care it needs to grow.

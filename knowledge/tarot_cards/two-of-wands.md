@@ -1,3 +1,3 @@
 # Two of Wands
 
-Cân nhắc hướng đi trước khi bước ra khỏi phạm vi quen thuộc.
+Consider your direction before leaving familiar ground.

@@ -1,5 +1,5 @@
 {
-  "language": "vi",
+  "language": "en",
   "deck_reference": "Rider–Waite–Smith",
   "orientation": "upright",
   "editorial_status": "example",
@@ -7,33 +7,50 @@
     {
       "id": "the-moon",
       "name": "The Moon",
-      "symbols": ["Ánh trăng", "Con đường đi qua giữa hai tòa tháp"],
-      "interpretation": "Có một hướng để đi, dù hiện tại chỉ nhìn thấy được một đoạn.",
-      "reflection_question": "Trong điều đang làm bạn do dự, đâu là dữ kiện và đâu là giả định?"
+      "symbols": [
+        "Moonlight",
+        "A path between two towers"
+      ],
+      "interpretation": "You may see only part of the path and still have enough light to begin.",
+      "reflection_question": "What do you know, and what are you assuming?"
     },
     {
       "id": "eight-of-swords",
       "name": "Eight of Swords",
-      "symbols": ["Nhân vật bị bịt mắt", "Những thanh kiếm cắm quanh nhân vật"],
-      "interpretation": "Trong số những giới hạn đang hiện diện, có thể có một điều kiện do chính mình đặt ra và có thể nới lỏng.",
-      "reflection_question": "Bạn đang đợi điều gì phải đúng rồi mới cho phép mình bắt đầu?"
+      "symbols": [
+        "A blindfolded figure",
+        "Swords surrounding the figure"
+      ],
+      "interpretation": "One limit may be a condition you set yourself and could relax.",
+      "reflection_question": "What are you waiting to get right before you let yourself begin?"
     },
     {
       "id": "page-of-pentacles",
       "name": "Page of Pentacles",
-      "symbols": ["Nhân vật ngắm đồng tiền đang nâng bằng hai tay"],
-      "interpretation": "Một việc cụ thể, đủ nhỏ để cầm nắm và quan sát, có thể cho ta dữ kiện để đi tiếp.",
-      "reflection_question": "Bạn có thể tạo ra thứ gì trong 15 phút để nhìn rõ hơn ý tưởng của mình?"
+      "symbols": [
+        "A figure studying a pentacle held up in both hands"
+      ],
+      "interpretation": "A small, tangible experiment can give you something to evaluate.",
+      "reflection_question": "What could you make in fifteen minutes and review right away?"
     }
   ],
   "spreads": [
     {
       "id": "notice-release-try",
-      "name": "Nhìn kỹ, nới lỏng, thử một bước",
+      "name": "Notice, release, try",
       "positions": [
-        { "id": "notice", "question": "Điều gì đáng được nhìn kỹ hơn?" },
-        { "id": "release", "question": "Điều kiện nào có thể nới lỏng?" },
-        { "id": "try", "question": "Bước nhỏ nào đáng thử?" }
+        {
+          "id": "notice",
+          "question": "What deserves a closer look?"
+        },
+        {
+          "id": "release",
+          "question": "Which condition could you relax?"
+        },
+        {
+          "id": "try",
+          "question": "What small step could you try?"
+        }
       ]
     }
   ]

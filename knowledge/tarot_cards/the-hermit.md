@@ -1,3 +1,3 @@
 # The Hermit
 
-Lùi lại một mình để tìm câu trả lời của riêng mình.
+Step away from the noise to find your own answer.

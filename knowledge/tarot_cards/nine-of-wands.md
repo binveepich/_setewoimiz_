@@ -1,3 +1,3 @@
 # Nine of Wands
 
-Vẫn kiên trì nhưng dè chừng sau nhiều lần va vấp.
+You keep going despite the caution that comes with repeated setbacks.

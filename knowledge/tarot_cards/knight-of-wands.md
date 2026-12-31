@@ -1,3 +1,3 @@
 # Knight of Wands
 
-Lao theo điều mình say mê, đôi khi quá nóng vội.
+Enthusiasm drives you forward, sometimes too quickly.

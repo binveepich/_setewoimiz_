@@ -1,3 +1,3 @@
 # The Star
 
-Dần tìm lại hy vọng sau tổn thương.
+Hope slowly returns after a painful experience.

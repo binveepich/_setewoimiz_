@@ -1,3 +1,3 @@
 # King of Swords
 
-Dựa vào lý lẽ và nguyên tắc để đưa ra phán đoán.
+Use reason and consistent principles to reach a judgment.

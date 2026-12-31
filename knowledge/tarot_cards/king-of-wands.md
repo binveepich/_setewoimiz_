@@ -1,3 +1,3 @@
 # King of Wands
 
-Dẫn dắt mọi người bằng tầm nhìn và sự quyết đoán.
+Lead others with vision and conviction.

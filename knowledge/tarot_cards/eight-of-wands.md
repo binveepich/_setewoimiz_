@@ -1,3 +1,3 @@
 # Eight of Wands
 
-Tin tức dồn dập khiến sự việc tiến triển nhanh.
+News arrives quickly and events gather speed.

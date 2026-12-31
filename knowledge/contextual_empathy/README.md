@@ -1,11 +1,13 @@
-# Thấu cảm ngữ cảnh
+# Reading with empathy
 
-Điều gì khiến câu hỏi này xuất hiện đúng vào hôm ấy?
+What made this question matter on that particular day?
 
-Để người hỏi kể trước. Ghi riêng điều họ biết lúc rút bài, điều họ cảm thấy khi ấy và điều chỉ biết về sau. Giữ nguyên chỗ họ không nhớ.
+Let the person tell the story first. Separate what they knew at the time, how they felt and what they learned later. Leave gaps where memory is uncertain.
 
-Khi được mời góp ý, chọn một chi tiết từ lời kể rồi đề xuất một cách hiểu dè dặt. Tìm thêm một cách hiểu khác và hỏi điều gì giúp phân biệt chúng. Nếu chưa có căn cứ, để ngỏ. Người kể có thể bác bỏ cả hai.
+When invited to respond, point to one detail that shaped your impression. Consider another explanation and ask an open question. Leave room for both guesses to be wrong.
 
-Ví dụ hư cấu — Với câu “Nếu mình thôi nhắn trước thì sao?”, người hỏi có thể mong được chủ động tìm đến, cũng có thể chỉ đang cần nghỉ. Hỏi “Hôm ấy, điều gì khiến bạn muốn ngừng nhắn trước?” và chờ câu trả lời.
+## A fictional example
 
-Khi đối chiếu, ghi điều khớp, điều sai và điều chưa thể biết. Phân biệt cảm giác được thấu hiểu với một dự đoán đã được xác nhận. Giữ suy đoán về người khác trong phạm vi phiên. Chỉ đề xuất sửa nghĩa lá khi người kể chỉ ra phần có thể dùng lại ở hoàn cảnh khác.
+“If I stop texting first, what will happen?” could express a wish to feel wanted or a need for rest. Try asking, “What made you consider taking a break from reaching out that day?” Then wait for the answer.
+
+When revisiting a reading, record what fit, what missed and what remains unknown. Feeling understood and confirming a prediction are different outcomes. Keep guesses about another person within the conversation. Revise a card entry only when the insight applies beyond that story.

@@ -1,11 +1,13 @@
 # setewoimiz
 
-Bạn có thể bắt đầu bằng cách [tra một trong 78 lá Tarot](knowledge/tarot_cards/README.md). Mỗi lá có một câu gợi ý để bạn tự liên hệ với câu hỏi của mình.
+An English-language guide to Tarot for self-reflection. Explore how the question, the imagery on a card and its position in a spread shape a reading.
 
-## Đọc một trải bài
+[Browse all 78 cards](knowledge/tarot_cards/README.md) by suit or Major Arcana. Each entry offers one short interpretation.
 
-[Một dự án cứ nằm trong đầu](knowledge/tarot/reading-example.md) minh họa cách cùng một câu hỏi đi qua ba vị trí. Khi đọc cho người khác, hãy để họ kể trước. [Thấu cảm ngữ cảnh](knowledge/contextual_empathy/README.md) gợi ý cách hỏi lại khi bạn chưa chắc mình hiểu đúng.
+## Follow a reading
 
-## Dùng với AI
+[When a project stays in your head](knowledge/tarot/reading-example.md) follows one question through three cards. [Reading with empathy](knowledge/contextual_empathy/README.md) explores how to check an impression with the person asking.
 
-[Hướng dẫn đọc bài](docs/ai-reading.md) đi kèm [dữ liệu mẫu ba lá](knowledge/tarot/sample.json). Chỉ ba lá trong ví dụ có mô tả biểu tượng và câu hỏi gợi mở. Bộ 78 lá là các diễn giải ngắn của dự án, dùng để suy ngẫm và chưa được kiểm chứng về khả năng dự đoán.
+## Read with AI
+
+The [AI guide](docs/ai-reading.md) uses a [three-card JSON example](knowledge/tarot/sample.json). Only these three entries include imagery and reflection questions. The interpretations are prompts for reflection, with no claim of predictive accuracy.

@@ -1,3 +1,3 @@
 # Four of Wands
 
-Cùng nhau ăn mừng một cột mốc và cảm thấy mình thuộc về.
+Celebrate a milestone with people who make you feel at home.

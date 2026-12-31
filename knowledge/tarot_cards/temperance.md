@@ -1,3 +1,3 @@
 # Temperance
 
-Điều chỉnh từng chút để dung hòa những khác biệt.
+Small adjustments bring different needs into balance.

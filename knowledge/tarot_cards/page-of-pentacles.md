@@ -1,3 +1,3 @@
 # Page of Pentacles
 
-Bắt đầu học bằng một việc nhỏ có thể quan sát kết quả.
+Begin learning with a small task whose results you can observe.

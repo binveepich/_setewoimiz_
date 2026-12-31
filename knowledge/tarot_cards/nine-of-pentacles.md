@@ -1,3 +1,3 @@
 # Nine of Pentacles
 
-Tận hưởng sự độc lập do chính mình vun đắp.
+Enjoy the independence you have earned.

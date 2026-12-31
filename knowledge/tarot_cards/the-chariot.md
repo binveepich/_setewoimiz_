@@ -1,3 +1,3 @@
 # The Chariot
 
-Giữ vững hướng đi giữa những thôi thúc trái chiều.
+Hold your course as competing impulses pull you in different directions.

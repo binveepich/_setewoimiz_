@@ -1,3 +1,3 @@
 # The Magician
 
-Biến ý định thành hành động bằng những gì mình đang có.
+Use the tools at hand to turn intention into action.

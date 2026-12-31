@@ -1,3 +1,3 @@
 # The Hanged Man
 
-Tạm buông ý muốn kiểm soát để nhìn từ góc khác.
+Loosen your grip on the outcome to see another perspective.

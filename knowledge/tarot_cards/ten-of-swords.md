@@ -1,3 +1,3 @@
 # Ten of Swords
 
-Một kết thúc đau đớn đánh dấu giới hạn chịu đựng.
+A painful ending marks the limit of what you can bear.

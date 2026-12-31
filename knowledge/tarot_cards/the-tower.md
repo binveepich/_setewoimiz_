@@ -1,3 +1,3 @@
 # The Tower
 
-Một biến cố bất ngờ làm lung lay điều từng tưởng vững chắc.
+A sudden upheaval shakes what once felt secure.

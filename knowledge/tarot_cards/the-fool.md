@@ -1,3 +1,3 @@
 # The Fool
 
-Bước vào điều mới với sự tò mò dù chưa biết đường đi.
+Take a first step into the unknown with curiosity.

@@ -1,3 +1,3 @@
 # Knight of Swords
 
-Theo đuổi lập luận quyết liệt đến mức dễ bỏ qua người khác.
+Pursuing an argument too forcefully can drown out other voices.

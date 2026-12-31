@@ -1,3 +1,3 @@
 # Three of Wands
 
-Chờ kết quả đầu tiên và nhìn xa hơn kế hoạch ban đầu.
+Watch for the first results and look beyond your original plan.

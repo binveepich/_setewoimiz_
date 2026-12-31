@@ -1,3 +1,3 @@
 # Judgement
 
-Nhìn lại quá khứ để quyết định cách sống tiếp.
+Look back on past choices to decide how to live now.

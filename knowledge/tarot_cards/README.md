@@ -1,8 +1,8 @@
-# Tra cứu 78 lá Tarot
+# Tarot card index
 
-Mỗi lá có một cách hiểu ngắn theo góc nhìn biên tập, lấy hệ Rider–Waite–Smith làm điểm xuất phát. Các câu gợi ý dùng để tự soi chiếu. Bản này chưa tách nghĩa xuôi và ngược.
+These short readings reflect the project’s interpretation of the Rider–Waite–Smith tradition. Use them as starting points for reflection. Reversals have no separate entries yet.
 
-## Ẩn chính
+## Major Arcana
 
 - [The Fool](the-fool.md)
 - [The Magician](the-magician.md)
@@ -27,7 +27,7 @@ Mỗi lá có một cách hiểu ngắn theo góc nhìn biên tập, lấy hệ 
 - [Judgement](judgement.md)
 - [The World](the-world.md)
 
-## Gậy
+## Wands
 
 - [Ace of Wands](ace-of-wands.md)
 - [Two of Wands](two-of-wands.md)
@@ -44,7 +44,7 @@ Mỗi lá có một cách hiểu ngắn theo góc nhìn biên tập, lấy hệ 
 - [Queen of Wands](queen-of-wands.md)
 - [King of Wands](king-of-wands.md)
 
-## Cốc
+## Cups
 
 - [Ace of Cups](ace-of-cups.md)
 - [Two of Cups](two-of-cups.md)
@@ -61,7 +61,7 @@ Mỗi lá có một cách hiểu ngắn theo góc nhìn biên tập, lấy hệ 
 - [Queen of Cups](queen-of-cups.md)
 - [King of Cups](king-of-cups.md)
 
-## Kiếm
+## Swords
 
 - [Ace of Swords](ace-of-swords.md)
 - [Two of Swords](two-of-swords.md)
@@ -78,7 +78,7 @@ Mỗi lá có một cách hiểu ngắn theo góc nhìn biên tập, lấy hệ 
 - [Queen of Swords](queen-of-swords.md)
 - [King of Swords](king-of-swords.md)
 
-## Tiền
+## Pentacles
 
 - [Ace of Pentacles](ace-of-pentacles.md)
 - [Two of Pentacles](two-of-pentacles.md)

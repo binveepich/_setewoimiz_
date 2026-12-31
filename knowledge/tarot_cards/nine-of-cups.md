@@ -1,3 +1,3 @@
 # Nine of Cups
 
-Cảm thấy mãn nguyện khi một mong muốn riêng thành hiện thực.
+A personal wish fulfilled brings quiet satisfaction.

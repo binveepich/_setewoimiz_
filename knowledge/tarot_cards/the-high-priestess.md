@@ -1,3 +1,3 @@
 # The High Priestess
 
-Lắng nghe trực giác khi còn nhiều điều chưa bộc lộ.
+Listen to your intuition while much remains unspoken.

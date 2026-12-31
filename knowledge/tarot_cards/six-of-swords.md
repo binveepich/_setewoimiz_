@@ -1,3 +1,3 @@
 # Six of Swords
 
-Rời vùng căng thẳng và dần tìm lại bình yên.
+Leave a tense situation and gradually regain peace of mind.

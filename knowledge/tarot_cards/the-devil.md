@@ -1,3 +1,3 @@
 # The Devil
 
-Nhận ra sức hút của điều đang khiến mình lệ thuộc.
+Notice the pull of something you have come to depend on.
