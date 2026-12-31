@@ -1,0 +1,40 @@
+{
+  "language": "vi",
+  "deck_reference": "Rider–Waite–Smith",
+  "orientation": "upright",
+  "editorial_status": "example",
+  "cards": [
+    {
+      "id": "the-moon",
+      "name": "The Moon",
+      "symbols": ["Ánh trăng", "Con đường đi qua giữa hai tòa tháp"],
+      "interpretation": "Có một hướng để đi, dù hiện tại chỉ nhìn thấy được một đoạn.",
+      "reflection_question": "Trong điều đang làm bạn do dự, đâu là dữ kiện và đâu là giả định?"
+    },
+    {
+      "id": "eight-of-swords",
+      "name": "Eight of Swords",
+      "symbols": ["Nhân vật bị bịt mắt", "Những thanh kiếm cắm quanh nhân vật"],
+      "interpretation": "Trong số những giới hạn đang hiện diện, có thể có một điều kiện do chính mình đặt ra và có thể nới lỏng.",
+      "reflection_question": "Bạn đang đợi điều gì phải đúng rồi mới cho phép mình bắt đầu?"
+    },
+    {
+      "id": "page-of-pentacles",
+      "name": "Page of Pentacles",
+      "symbols": ["Nhân vật ngắm đồng tiền đang nâng bằng hai tay"],
+      "interpretation": "Một việc cụ thể, đủ nhỏ để cầm nắm và quan sát, có thể cho ta dữ kiện để đi tiếp.",
+      "reflection_question": "Bạn có thể tạo ra thứ gì trong 15 phút để nhìn rõ hơn ý tưởng của mình?"
+    }
+  ],
+  "spreads": [
+    {
+      "id": "notice-release-try",
+      "name": "Nhìn kỹ, nới lỏng, thử một bước",
+      "positions": [
+        { "id": "notice", "question": "Điều gì đáng được nhìn kỹ hơn?" },
+        { "id": "release", "question": "Điều kiện nào có thể nới lỏng?" },
+        { "id": "try", "question": "Bước nhỏ nào đáng thử?" }
+      ]
+    }
+  ]
+}
